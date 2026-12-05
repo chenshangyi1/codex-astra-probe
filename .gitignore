@@ -1,0 +1,11 @@
+# Local credentials and tokens
+auth.json
+*.env
+.env*
+
+# Python & OS
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.DS_Store
